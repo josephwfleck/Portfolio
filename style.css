@@ -268,7 +268,29 @@ a.btn:hover {
 .card p {
   margin-bottom: 16px;
 }
+.link-list a,
+.link-list a:link,
+.link-list a:visited {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: var(--bg);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
 
+.link-list a:hover,
+.link-list a:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+  background-color: var(--surface-elevated);
+}
 .link-list {
   margin-top: 0;
 }
