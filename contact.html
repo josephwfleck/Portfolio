@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name — Contact &amp; Links</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <img src="images/profile.webp" alt="Your Name" class="header-avatar">
+      <div class="header-top">
+        <span class="header-name">Your Name</span>
+        <span class="header-role">Target Position Title</span>
+      </div>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="index.html">Portfolio</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html" class="active">Contact &amp; Links</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="contact-grid">
+        <section class="card">
+          <h2>Links &amp; Profiles</h2>
+          <p>Find my work, code repositories, and professional profiles below.</p>
+          <ul class="link-list">
+            <li>
+              <a href="mailto:you@example.com">
+                <span>Email</span>
+                <span>you@example.com &rarr;</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+                <span>@yourusername &rarr;</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">
+                <span>LinkedIn</span>
+                <span>/in/yourusername &rarr;</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Send a Message</h2>
+          <form class="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain">
+            <label>
+              Name
+              <input type="text" name="name" required placeholder="Jane Doe">
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required placeholder="jane@example.com">
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" required placeholder="Hello! I'd love to connect regarding..."></textarea>
+            </label>
+            <button type="submit" class="btn">Open in Email Client</button>
+          </form>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
