@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name — Contact &amp; Links</title>
+  <title>Joseph Fleck — Contact &amp; Links</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
     <header class="site-header">
-      <img src="images/profile.webp" alt="Your Name" class="header-avatar">
+      <img src="images/Joseph Fleck Logo.svg" alt="Joseph Fleck Logo" class="header-avatar">
       <div class="header-top">
-        <span class="header-name">Your Name</span>
-        <span class="header-role">Target Position Title</span>
+        <span class="header-name">Joseph Fleck</span>
+        <span class="header-role">Technical Direction</span>
       </div>
       <nav class="header-nav" aria-label="Primary Navigation">
         <a href="index.html">Portfolio</a>
@@ -23,51 +23,99 @@
 
     <main>
       <div class="contact-grid">
-        <section class="card">
-          <h2>Links &amp; Profiles</h2>
-          <p>Find my work, code repositories, and professional profiles below.</p>
+        <section class="card contact-links-card" aria-labelledby="links-heading">
+          <h2 id="links-heading">Links &amp; Profiles</h2>
+          <p>Reach out directly by email or connect on LinkedIn.</p>
+
           <ul class="link-list">
             <li>
-              <a href="mailto:you@example.com">
-                <span>Email</span>
-                <span>you@example.com &rarr;</span>
+              <a href="mailto:josephwfleck@gmail.com">
+                <span class="link-label">Email</span>
+                <span class="link-value">josephwfleck@gmail.com &rarr;</span>
               </a>
             </li>
             <li>
-              <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">
-                <span>GitHub</span>
-                <span>@yourusername &rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">
-                <span>LinkedIn</span>
-                <span>/in/yourusername &rarr;</span>
+              <a href="https://www.linkedin.com/in/joseph-fleck/" target="_blank" rel="noopener noreferrer">
+                <span class="link-label">LinkedIn</span>
+                <span class="link-value">/in/joseph-fleck &rarr;</span>
               </a>
             </li>
           </ul>
+
+          <div class="card-footer-actions">
+            <button type="button" class="btn btn-secondary" id="copyEmailBtn">Copy Email Address</button>
+            <span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span>
+          </div>
         </section>
 
-        <section class="card">
-          <h2>Send a Message</h2>
-          <form class="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain">
-            <label>
+        <section class="card contact-form-card" aria-labelledby="message-heading">
+          <h2 id="message-heading">Send a Message</h2>
+          <p>Opens a pre-filled message in your default email app.</p>
+
+          <form class="contact-form" id="contactForm">
+            <label for="senderName" class="field-right">
               Name
-              <input type="text" name="name" required placeholder="Jane Doe">
+              <input type="text" id="senderName" name="name" value="Jane Doe" required autocomplete="name" placeholder="Jane Doe">
             </label>
-            <label>
+
+            <label for="senderEmail" class="field-right">
               Email
-              <input type="email" name="email" required placeholder="jane@example.com">
+              <input type="email" id="senderEmail" name="email" value="jane@example.com" required autocomplete="email" placeholder="jane@example.com">
             </label>
-            <label>
+
+            <label for="senderMessage" class="field-right">
               Message
-              <textarea name="message" rows="4" required placeholder="Hello! I'd love to connect regarding..."></textarea>
+              <textarea id="senderMessage" name="message" rows="5" required placeholder="Hello! I'd love to connect regarding...">Hello! I'd love to connect regarding Technical Direction opportunities.</textarea>
             </label>
-            <button type="submit" class="btn">Open in Email Client</button>
+
+            <div class="form-actions">
+              <button type="submit" class="btn">Open in Email Client</button>
+            </div>
           </form>
         </section>
       </div>
     </main>
   </div>
+
+  <script>
+    const copyEmailBtn = document.getElementById("copyEmailBtn");
+    const copyStatus = document.getElementById("copyStatus");
+    const emailAddress = "josephwfleck@gmail.com";
+
+    copyEmailBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(emailAddress);
+        copyStatus.textContent = "Copied!";
+      } catch {
+        const tempInput = document.createElement("input");
+        tempInput.value = emailAddress;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand("copy");
+        document.body.removeChild(tempInput);
+        copyStatus.textContent = "Copied!";
+      }
+
+      setTimeout(() => {
+        copyStatus.textContent = "";
+      }, 2200);
+    });
+
+    const contactForm = document.getElementById("contactForm");
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const name = document.getElementById("senderName").value.trim();
+      const email = document.getElementById("senderEmail").value.trim();
+      const message = document.getElementById("senderMessage").value.trim();
+
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(
+        `Name: ${name}\nEmail: ${email}\n\n${message}`
+      );
+
+      window.location.href = `mailto:${emailAddress}?subject=${subject}&body=${body}`;
+    });
+  </script>
 </body>
 </html>

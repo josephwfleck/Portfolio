@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name — Portfolio</title>
+  <title>Joseph Fleck — Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
     <header class="site-header">
-      <img src="images/profile.webp" alt="Your Name" class="header-avatar">
+      <img src="images/Joseph Fleck Logo.svg" alt="Joseph Fleck Logo" class="header-avatar">
       <div class="header-top">
-        <span class="header-name">Your Name</span>
-        <span class="header-role">Target Position Title</span>
+        <span class="header-name">Joseph Fleck</span>
+        <span class="header-role">Technical Direction</span>
       </div>
       <nav class="header-nav" aria-label="Primary Navigation">
         <a href="index.html" class="active">Portfolio</a>
@@ -22,32 +22,81 @@
     </header>
 
     <main>
-      <section class="gallery-grid" aria-label="Portfolio Gallery">
-        <article class="gallery-card">
-          <img src="images/work-1.webp" alt="Project One preview" loading="lazy">
-          <div class="gallery-caption">
-            <h3>Project Title One</h3>
-            <p>Brief description of the work, tools used, or outcome.</p>
-          </div>
-        </article>
+      <div class="page-actions">
+        <a href="portfolio images/Joseph Fleck Portfolio.pdf" target="_blank" rel="noopener noreferrer" class="btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+            <line x1="10" y1="14" x2="21" y2="3"/>
+          </svg>
+          View PDF
+        </a>
+      </div>
 
-        <article class="gallery-card">
-          <img src="images/work-2.webp" alt="Project Two preview" loading="lazy">
-          <div class="gallery-caption">
-            <h3>Project Title Two</h3>
-            <p>Brief description of the work, tools used, or outcome.</p>
-          </div>
-        </article>
+      <section class="portfolio-stream" aria-label="Portfolio Gallery">
+        <figure class="portfolio-slide">
+          <img src="portfolio images/Joseph Fleck Portfolio1.webp" alt="Portfolio Page 1">
+        </figure>
 
-        <article class="gallery-card">
-          <img src="images/work-3.webp" alt="Project Three preview" loading="lazy">
-          <div class="gallery-caption">
-            <h3>Project Title Three</h3>
-            <p>Brief description of the work, tools used, or outcome.</p>
-          </div>
-        </article>
+        <figure class="portfolio-slide">
+          <img src="portfolio images/Joseph Fleck Portfolio2.webp" alt="Portfolio Page 2" loading="lazy">
+        </figure>
+
+        <figure class="portfolio-slide">
+          <img src="portfolio images/Joseph Fleck Portfolio3.webp" alt="Portfolio Page 3" loading="lazy">
+        </figure>
+
+        <figure class="portfolio-slide">
+          <img src="portfolio images/Joseph Fleck Portfolio4.webp" alt="Portfolio Page 4" loading="lazy">
+        </figure>
+
+        <figure class="portfolio-slide">
+          <img src="portfolio images/Joseph Fleck Portfolio5.webp" alt="Portfolio Page 5" loading="lazy">
+        </figure>
+
+        <figure class="portfolio-slide">
+          <img src="portfolio images/Joseph Fleck Portfolio6.webp" alt="Portfolio Page 6" loading="lazy">
+        </figure>
+
+        <figure class="portfolio-slide">
+          <img src="portfolio images/Joseph Fleck Portfolio7.webp" alt="Portfolio Page 7" loading="lazy">
+        </figure>
+
+        <figure class="portfolio-slide">
+          <img src="portfolio images/Joseph Fleck Portfolio8.webp" alt="Portfolio Page 8" loading="lazy">
+        </figure>
+
+        <figure class="portfolio-slide">
+          <img src="portfolio images/Joseph Fleck Portfolio9.webp" alt="Portfolio Page 9" loading="lazy">
+        </figure>
+
+        <figure class="portfolio-slide">
+          <img src="portfolio images/Joseph Fleck Portfolio10.webp" alt="Portfolio Page 10" loading="lazy">
+        </figure>
       </section>
     </main>
   </div>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script>
+    const backToTopBtn = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.add("visible");
+      } else {
+        backToTopBtn.classList.remove("visible");
+      }
+    }, { passive: true });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
 </body>
 </html>
