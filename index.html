@@ -1,12 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Joseph Fleck — Portfolio</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/svg+xml" href="images/Favicon.svg">
+
 </head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-54VTZ5PP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
 <body>
   <div class="container">
     <header class="site-header">
@@ -23,16 +32,36 @@
     </header>
 
     <main>
-      <div class="page-actions">
-        <a href="PortfolioImages/JosephFleckPortfolio.pdf" target="_blank" rel="noopener noreferrer" class="btn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-            <polyline points="15 3 21 3 21 9"/>
-            <line x1="10" y1="14" x2="21" y2="3"/>
-          </svg>
-          View PDF
-        </a>
-      </div>
+      <section class="bio-section" aria-labelledby="bio-heading">
+        <figure class="bio-headshot">
+          <img src="images/JosephFleckHeadshot.webp" alt="Headshot of Joseph Fleck, Technical Director" width="480" height="600">
+        </figure>
+
+        <div class="bio-details">
+          <p class="bio-eyebrow">About</p>
+          <h1 id="bio-heading">Joseph Fleck</h1>
+          <p>
+            I’m Joseph Fleck, a graduating MFA Technical Direction candidate at Carnegie Mellon University targeting draftsperson and project manager roles in commercial entertainment production. My drafting highlights a core part of the technical design and build-planning work behind every piece I touch, supported by recent experience at TAIT and Rose Brand creating products and plans for both customers and internal teams. Currently, I’m project managing seven productions at CMU—partnering closely with designers to turn creative concepts into buildable reality while fostering an inclusive team environment where people do their best work.
+
+
+          </p>
+          <p>
+            Outside the shop, I’m an avid baker, a mediocre mead maker, and usually either testing a new recipe or hiking and camping in national and state parks. I also enjoy tabletop games including <em>D&amp;D</em>, <em>Spirit Island</em>, and <em>Mysterium</em>.Take a look through my portfolio below, and reach out anytime with questions!
+          </p>
+          <div class="bio-links">
+            <a href="PortfolioImages/JosephFleckPortfolio.pdf" target="_blank" rel="noopener noreferrer" class="btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+              View Portfolio PDF
+            </a>
+            <a href="contact.html" class="btn">Contact &amp; Links</a>
+          </div>
+        </div>
+      </section>
 
       <section class="portfolio-stream" aria-label="Portfolio Gallery">
         <figure class="portfolio-slide">
@@ -86,8 +115,9 @@
   </div>
 
   <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <polyline points="18 15 12 9 6 15"/>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
     </svg>
   </button>
 
@@ -100,10 +130,10 @@
       } else {
         backToTopBtn.classList.remove("visible");
       }
-    }, { passive: true });
+    }, {passive: true});
 
     backToTopBtn.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({top: 0, behavior: "smooth"});
     });
   </script>
 </body>
