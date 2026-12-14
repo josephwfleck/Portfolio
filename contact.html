@@ -32,22 +32,27 @@
       <div class="contact-grid">
         <section class="card contact-links-card" aria-labelledby="links-heading">
           <h2 id="links-heading">Links &amp; Profiles</h2>
-          <p>Reach out directly by email or connect on LinkedIn.</p>
 
-          <ul class="link-list">
-            <li>
-              <a href="mailto:josephwfleck@gmail.com">
-                <span class="link-label">Email</span>
-                <span class="link-value">josephwfleck@gmail.com &rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.linkedin.com/in/joseph-fleck/" target="_blank" rel="noopener noreferrer">
-                <span class="link-label">LinkedIn</span>
-                <span class="link-value">/in/joseph-fleck &rarr;</span>
-              </a>
-            </li>
-          </ul>
+          <div class="link-actions">
+            <a href="mailto:josephwfleck@gmail.com" class="btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              Email: josephwfleck@gmail.com
+            </a>
+
+            <a href="https://www.linkedin.com/in/joseph-fleck/" target="_blank" rel="noopener noreferrer" class="btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+              LinkedIn: /in/joseph-fleck
+            </a>
+          </div>
 
           <div class="card-footer-actions">
             <button type="button" class="btn btn-secondary" id="copyEmailBtn">Copy Email Address</button>
@@ -62,17 +67,17 @@
           <form class="contact-form" id="contactForm">
             <label for="senderName" class="field-right">
               Name
-              <input type="text" id="senderName" name="name" value="Jane Doe" required autocomplete="name" placeholder="Jane Doe">
+              <input type="text" id="senderName" name="name" required autocomplete="name" placeholder="Jane Doe">
             </label>
 
             <label for="senderEmail" class="field-right">
               Email
-              <input type="email" id="senderEmail" name="email" value="jane@example.com" required autocomplete="email" placeholder="jane@example.com">
+              <input type="email" id="senderEmail" name="email" required autocomplete="email" placeholder="jane@example.com">
             </label>
 
             <label for="senderMessage" class="field-right">
               Message
-              <textarea id="senderMessage" name="message" rows="5" required placeholder="Hello! I'd love to connect regarding...">Hello! I'd love to connect...</textarea>
+              <textarea id="senderMessage" name="message" rows="5" required placeholder="Hello! I'd love to connect regarding..."></textarea>
             </label>
 
             <div class="form-actions">
@@ -83,8 +88,7 @@
       </div>
     </main>
     <footer class="site-footer">
-      <p class="footer-meta">&copy; 2026 Joseph Fleck &mdash; Technical Direction</p>
-      </nav>
+      <p class="footer-meta">&copy; 2026 Joseph Fleck</p>
     </footer>
   </div>
 
