@@ -220,8 +220,6 @@ main {
   opacity: 0;
   visibility: hidden;
   transform: translateY(12px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
-  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease, background-color 0.15s ease;
 }
 
 .back-to-top.visible {
@@ -275,8 +273,6 @@ a.btn {
   font-weight: 600;
   line-height: 1;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(127, 165, 249, 0.25);
-  transition: background-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .btn:hover,
@@ -284,7 +280,6 @@ a.btn:hover {
   background-color: var(--accent-hover);
   color: var(--accent-text);
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(127, 165, 249, 0.35);
 }
 
 .resume-paper,
@@ -460,5 +455,88 @@ a.btn:hover {
 @media print {
   .site-footer {
     display: none;
+  }
+}
+
+.headshot-credit {
+  
+  margin-top: 0.45rem;
+  font-size: 0.8rem;
+  opacity: 0.72;
+}
+
+.headshot-credit a {
+  color: inherit;
+}
+
+.bio-section {
+  display: grid;
+  grid-template-columns: minmax(180px, 240px) 1fr;
+  gap: 1.75rem;
+  align-items: start;
+  margin: 1.5rem 0 2rem;
+}
+
+.bio-headshot-wrap {
+  width: 100%;
+}
+
+.bio-headshot {
+  margin: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+}
+
+.bio-headshot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.headshot-credit {
+  display: block;
+  margin: 0.45rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.3;
+  color: inherit;
+  opacity: 0.8;
+}
+
+.bio-eyebrow {
+  margin: 0 0 0.25rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.bio-details h1 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  line-height: 1.2;
+}
+
+.bio-details p {
+  margin: 0 0 0.85rem;
+  line-height: 1.6;
+}
+
+.bio-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 640px) {
+  .bio-section {
+    grid-template-columns: 1fr;
+  }
+
+  .bio-headshot-wrap {
+    max-width: 220px;
   }
 }
